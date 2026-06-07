@@ -1,0 +1,6 @@
+{
+  "name": "vault-workflow",
+  "version": "1.0.0",
+  "description": "Obsidian vault automation suite: reflect, capture, concept, promote, inbox-review. Resolves the vault root from ~/.claude/CLAUDE.md (## Obsidian Vault -> Root).",
+  "author": { "name": "Shaun Jullens" }
+}

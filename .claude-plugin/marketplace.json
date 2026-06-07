@@ -1,0 +1,12 @@
+{
+  "name": "vault-tools",
+  "owner": { "name": "Shaun Jullens" },
+  "plugins": [
+    {
+      "name": "vault-workflow",
+      "source": "./plugins/vault-workflow",
+      "description": "Obsidian vault automation: reflect, capture, concept, promote, inbox-review",
+      "category": "workflow"
+    }
+  ]
+}
